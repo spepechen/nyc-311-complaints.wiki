@@ -24,7 +24,7 @@ The challenge of this project is not mapping, for I get CartoDB, a tool of one-c
 Code for [Step 1](https://github.com/spepechen/NYC_311_complaints/blob/master/01_extracting_subsets.ipynb)/ [Step2](https://github.com/spepechen/NYC_311_complaints/blob/master/02_categorization.ipynb)
 
 Basically the whole process is like tree pruning- I cut off the those unwanted branches and transformed a tree into a desired shape. Here is the illustration of my analogy of data processing:  
-![](http://imgur.com/i3e3Vx3)
+![](http://i.imgur.com/i3e3Vx3.png)
 
 After those tedious works (and hours of staring at massive and messy data cluelessly), I got a data set with columns containing geo information and it was ready for mapping. Because of the maximum storage of my CartoDB account, I randomly selected 10k rows and imported it to CartoDB. Bang! Here comes the [map](https://spe.cartodb.com/viz/877ec864-4ec9-11e5-aace-0e018d66dc29/public_map)! 
 
