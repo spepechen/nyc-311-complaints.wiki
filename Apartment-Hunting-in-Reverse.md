@@ -16,7 +16,7 @@ The above is the map of sampled complaints from [NYC’s 311 service data portal
 * Traffic (yellow dots) - Car owners 
 * Utilities (green dots) - Homebodies
 
-#Method
+#Methods
 The challenge of this project is not mapping, for I get CartoDB, a tool of one-click happy mapping! (Reminder: If you are a student, don’t forget to get an educational account.) Instead, data processing and how to extract insights are the most difficult parts for a programming beginner like me. 
 
 1) I downloaded the huge CSV (6 GB) from NYC’s OpenDate portal and use command line to get a quick peek of what I had. 2) Next, I used IPython notebook and Pandas to clean, filter, cluster and classify types of complaints. 
