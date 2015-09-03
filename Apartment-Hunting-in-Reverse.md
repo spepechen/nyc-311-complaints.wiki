@@ -21,7 +21,7 @@ The challenge of this project is not mapping, for I get CartoDB, a tool of one-c
 
 1) I downloaded the huge CSV (6 GB) from NYC’s OpenDate portal and use command line to get a quick peek of what I had. 2) Next, I used IPython notebook and Pandas to clean, filter, cluster and classify types of complaints. 
 
-Code for [Step 1](https://github.com/spepechen/NYC_311_complaints/blob/master/01_extracting_subsets.ipynb)[Step 2](https://github.com/spepechen/NYC_311_complaints/blob/master/02_categorization.ipynb)
+Code for [Step 1](https://github.com/spepechen/NYC_311_complaints/blob/master/01_extracting_subsets.ipynb)[Step2](https://github.com/spepechen/NYC_311_complaints/blob/master/02_categorization.ipynb)
 
 Basically the whole process is like tree pruning- I cut off the those unwanted branches and transformed a tree into a desired shape. Here is the illustration of my analogy of data processing:  
 ![](http://imgur.com/i3e3Vx3)
