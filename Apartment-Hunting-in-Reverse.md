@@ -28,6 +28,6 @@ Basically the whole process is like tree pruning- I cut off the those unwanted b
 
 After those tedious works (and hours of staring at massive and messy data cluelessly), I got a data set with columns containing geo information and it was ready for mapping. Because of the maximum storage of my CartoDB account, I randomly selected 10k rows and imported it to CartoDB. Bang! Here comes the [map](https://spe.cartodb.com/viz/877ec864-4ec9-11e5-aace-0e018d66dc29/public_map)! 
 
-#Note
+#Notes
 The map is still very rough and may not directly address the issue I raise. I plan to keep working on it and I think my ultimate goal is to build an web application helping people find the best affordable rental places in NYC. So if you spot an error or want to leave a comment/ suggestion or simply say hi, shoot me an email! (spepe.chen@gmail.com) Thanks :) 
  
