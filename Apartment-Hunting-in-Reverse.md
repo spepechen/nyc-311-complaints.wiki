@@ -1,4 +1,4 @@
-#Finding the Less Worse Neighborhood in NYC
+#Finding the "Least Worst" Neighborhood in NYC
 
 We all know apartment hunting is hard in New York City. This is especially true for international students like me. I came to New York this May and needed to find a place settling down in a week before my course started. (That was the most miserable days. The only thing I knew about New York back then was it was the home of best bagels on the earth.) Even though I googled as much as I could, saw apartments in person and met landlords etc., it was never possible to get the whole picture of that neighborhood before I actually lived in.
 
