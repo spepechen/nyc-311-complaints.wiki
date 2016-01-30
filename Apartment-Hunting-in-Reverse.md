@@ -7,9 +7,11 @@ People normally want to find a place with some common nice features: convenience
 In order to tackle this problem, let's change the fixed mindset of typical apartment hunting. In this project I propose a reverse way of apartment hunting - not finding a best place, but finding a less worse neighborhood, that is, the area with fewest types of 311 complaints that you care about. 
 
 #Results
-![map](http://i.imgur.com/72ckIHU.png?1)
+![map](https://github.com/spepechen/spepechen.github.io/blob/master/img/311.png)
 
-The above is the map of sampled complaints from [NYC’s 311 service data portal since 2010](https://nycopendata.socrata.com/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9). (Click [here](https://spe.cartodb.com/viz/877ec864-4ec9-11e5-aace-0e018d66dc29/public_map) to see interactive version and explore your neighborhood a bit!) I categorized those 200+ complaints into four and each corresponds to a different kind of people.  
+#### Click [here](http://spepechen.github.io/work/311/311-complaints.html) to see interactive version and explore your neighborhood!
+
+The above is the map of sampled complaints from [NYC’s 311 service data portal since 2010](https://nycopendata.socrata.com/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9). I categorized those 200+ complaints into four and each corresponds to a different kind of people.  
 
 * Noise (red dots) - Quiet people 
 * Sanitation (blue dots) - Clean people 
